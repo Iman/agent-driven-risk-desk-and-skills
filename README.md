@@ -23,11 +23,13 @@ units, assumptions and degraded flag attached. A local dashboard shows
 the core results in a browser, and 14 plugin skills cover these tasks and
 setup.
 
+[![Checks](https://github.com/Iman/agent-driven-risk-desk-and-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/Iman/agent-driven-risk-desk-and-skills/actions/workflows/tests.yml)
 [![Tests](https://img.shields.io/badge/tests-818%20collected-blue)](docs/IMPLEMENTATION.md)
 [![Unit coverage](https://img.shields.io/badge/unit%20coverage-93.78%25-blue)](#evidence)
 [![Python](https://img.shields.io/badge/python-3.13%20tested-blue)](#get-started)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)](LICENSE)
 [![Risk Desk MCP connector on Glama: tool definition quality and endpoint health](https://glama.ai/mcp/connectors/com.avidquant/riskdesk/badges/score.svg)](https://glama.ai/mcp/connectors/com.avidquant/riskdesk)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.avidquant%2Friskdesk-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.avidquant/riskdesk)
 
 ## See the desk
 
@@ -681,6 +683,8 @@ market data.
 
 ## Where the desk is listed
 
+The listed pages answered on 27 November 2026.
+
 | Listing | Entry | Status |
 | --- | --- | --- |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.avidquant/riskdesk) | `com.avidquant/riskdesk`, version 0.2.0, with a remote entry for `https://riskdesk.avidquant.com/mcp` | Published 10 November 2026 |
@@ -688,6 +692,9 @@ market data.
 | Hosted service | [riskdesk.avidquant.com](https://riskdesk.avidquant.com), with MCP at `/mcp` | Live, 29 tools, synthetic examples |
 | Claude Code marketplace | [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json) in this repository, added with the command under [Install the plugin](#install-the-plugin) | Served from this repository |
 | Codex plugin | [.codex-plugin/plugin.json](plugins/risk-desk/.codex-plugin/plugin.json) in this repository, configured as under [Install the plugin](#install-the-plugin) | Served from this repository |
+
+Each directory maintains its own listing page. A listing describes the hosted
+endpoint or the repository as it was on the date shown.
 
 ## Development
 
