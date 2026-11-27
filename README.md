@@ -27,6 +27,7 @@ setup.
 [![Unit coverage](https://img.shields.io/badge/unit%20coverage-93.78%25-blue)](#evidence)
 [![Python](https://img.shields.io/badge/python-3.13%20tested-blue)](#get-started)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)](LICENSE)
+[![Risk Desk MCP connector on Glama: tool definition quality and endpoint health](https://glama.ai/mcp/connectors/com.avidquant/riskdesk/badges/score.svg)](https://glama.ai/mcp/connectors/com.avidquant/riskdesk)
 
 ## See the desk
 
@@ -683,6 +684,7 @@ market data.
 | Listing | Entry | Status |
 | --- | --- | --- |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.avidquant/riskdesk) | `com.avidquant/riskdesk`, version 0.2.0, with a remote entry for `https://riskdesk.avidquant.com/mcp` | Published 10 November 2026 |
+| [Glama connector](https://glama.ai/mcp/connectors/com.avidquant/riskdesk) | `com.avidquant/riskdesk`, imported from the official MCP Registry | Listed, 29 tools; ownership verified through the avidquant.com domain on 27 November 2026 |
 | Hosted service | [riskdesk.avidquant.com](https://riskdesk.avidquant.com), with MCP at `/mcp` | Live, 29 tools, synthetic examples |
 | Claude Code marketplace | [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json) in this repository, added with the command under [Install the plugin](#install-the-plugin) | Served from this repository |
 | Codex plugin | [.codex-plugin/plugin.json](plugins/risk-desk/.codex-plugin/plugin.json) in this repository, configured as under [Install the plugin](#install-the-plugin) | Served from this repository |
